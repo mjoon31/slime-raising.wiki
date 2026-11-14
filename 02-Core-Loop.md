@@ -24,7 +24,8 @@ flowchart TD
     K --> C
 ~~~
 
-씬 전환은 `SceneLoadManager`가 담당합니다. 결과와 보상은 `RewardUI`를 사용하며, 별도 End 씬은 현재 Build Settings에서 비활성화되어 있습니다.
+씬 전환은 `SceneLoadManager`가 담당합니다. 결과와 보상은 `RewardUI`를 사용하며, 별도 End 씬은 현재 Build Settings에서  
+비활성화되어 있습니다.
 
 ## 전투 안의 성장
 
@@ -34,7 +35,9 @@ flowchart TD
 4. 기존 액티브 스킬은 레벨업하고, 신규 스킬은 전용 매니저를 생성합니다.
 5. 패시브 스킬은 능력치 보너스에 반영됩니다.
 
-`SkillSelectUI`는 최대 3개 후보를 표시합니다. 코드상 전투 레벨이 5보다 클 때 패시브 후보를 추가하며, 최대 레벨에 도달한 스킬은 후보에서 제외합니다. 선택 중에는 게임 시간이 정지하고, 선택 타이머는 `Time.unscaledDeltaTime`으로 진행합니다. 제한시간 기본값은 30초이고, 시간이 끝나면 후보 중 하나를 자동 선택합니다.
+`SkillSelectUI`는 최대 3개 후보를 표시합니다. 코드상 전투 레벨이 5보다 클 때 패시브 후보를 추가하며, 최대 레벨에 도달한  
+스킬은 후보에서 제외합니다. 선택 중에는 게임 시간이 정지하고, 선택 타이머는 `Time.unscaledDeltaTime`으로 진행합니다.  
+제한시간 기본값은 30초이고, 시간이 끝나면 후보 중 하나를 자동 선택합니다.
 
 ## 전투 밖의 성장
 
@@ -49,7 +52,8 @@ flowchart TD
 
 ## 이벤트
 
-`EventManager`의 이벤트 웨이브 기본값은 5, 제한시간 기본값은 45초입니다. 활성화된 비석을 제한시간 안에 파괴하면 이벤트 스킬을 시작합니다. 실제 런타임 값은 씬 직렬화 설정을 따릅니다.
+`EventManager`의 이벤트 웨이브 기본값은 5, 제한시간 기본값은 45초입니다. 활성화된 비석을 제한시간 안에 파괴하면 이벤트  
+스킬을 시작합니다. 실제 런타임 값은 씬 직렬화 설정을 따릅니다.
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_3.jpg" width="250" alt="스킬 선택"/><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_4.jpg" width="250" alt="비석 이벤트"/></p>
 
