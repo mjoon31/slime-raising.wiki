@@ -33,17 +33,17 @@ flowchart TD
 
 ## 역할별 책임
 
-| 영역 | 주요 클래스 | 책임 |
+| 영&#8288;역 | 주&#8288;요&nbsp;클&#8288;래&#8288;스 | 책&#8288;임 |
 |---|---|---|
-| 씬 | SceneLoadManager, SceneLoading | 씬 전환, 비동기 로딩, 팁 |
-| 영속 데이터 | UserManager, UserData | 유저 정보·골드·옵션·강화 저장 |
-| 전투 제어 | BattleManager | 전투 시간, 처치 수, 종료 정리, 보상 계산 |
-| 스폰 | SpawnManager | 라운드·웨이브, 몬스터 풀, 보스 |
-| 캐릭터 | Character, Player, Monster | 능력치·피해·생사 |
-| 스킬 | PlayerSkillManager, BossSkillManager | 생성·공격 주기·레벨 |
-| 이벤트 | EventManager, PillarManager, EventSpawnManager | 비석 이벤트 흐름 |
-| 표시 | BattleUI, PlayerUI, RewardUI 등 | 전투·상태·결과 표시 |
-| 공통 | SoundManager, LanguageManager | 오디오, 언어 |
+| 씬 | SceneLoadManager,<br>SceneLoading | 씬 전&#8288;환, 비&#8288;동&#8288;기 로&#8288;딩, 팁 |
+| 영&#8288;속&nbsp;데&#8288;이&#8288;터 | UserManager,<br>UserData | 유&#8288;저 정&#8288;보·골&#8288;드·옵&#8288;션·강&#8288;화 저&#8288;장 |
+| 전&#8288;투&nbsp;제&#8288;어 | BattleManager | 전&#8288;투 시&#8288;간, 처&#8288;치 수, 종&#8288;료 정&#8288;리, 보&#8288;상 계&#8288;산 |
+| 스&#8288;폰 | SpawnManager | 라&#8288;운&#8288;드·웨&#8288;이&#8288;브, 몬&#8288;스&#8288;터 풀, 보&#8288;스 |
+| 캐&#8288;릭&#8288;터 | Character,<br>Player,<br>Monster | 능&#8288;력&#8288;치·피&#8288;해·생&#8288;사 |
+| 스&#8288;킬 | PlayerSkillManager,<br>BossSkillManager | 생&#8288;성·공&#8288;격 주&#8288;기·레&#8288;벨 |
+| 이&#8288;벤&#8288;트 | EventManager,<br>PillarManager,<br>EventSpawnManager | 비&#8288;석 이&#8288;벤&#8288;트 흐&#8288;름 |
+| 표&#8288;시 | BattleUI,<br>PlayerUI,<br>RewardUI 등 | 전&#8288;투·상&#8288;태·결&#8288;과 표&#8288;시 |
+| 공&#8288;통 | SoundManager,<br>LanguageManager | 오&#8288;디&#8288;오, 언&#8288;어 |
 
 ## 씬을 넘어 유지되는 매니저
 

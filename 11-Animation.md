@@ -8,15 +8,15 @@
 
 플레이어와 몬스터별 Animator Controller 및 Animation Clip이 `Assets/05_Animation/Characters`에 있습니다. 스크립트 래퍼가 Animator 파라미터를 변경합니다.
 
-| 대상 | 스크립트 메서드 | Animator 파라미터 |
+| 대&#8288;상 | 스&#8288;크&#8288;립&#8288;트&nbsp;메&#8288;서&#8288;드 | Animator&nbsp;파&#8288;라&#8288;미&#8288;터 |
 |---|---|---|
-| 플레이어 | SetMove | isMoving — bool |
-| 플레이어 | SetDead | isDead — bool |
-| 플레이어 | Hit | isHit — trigger |
-| 몬스터 | SetMove | isMoving — bool |
-| 몬스터 | Attack | attack — trigger |
-| 몬스터 | Hit | hit — trigger |
-| 몬스터 | Dead | Dead — trigger |
+| 플&#8288;레&#8288;이&#8288;어 | SetMove | isMoving — bool |
+| 플&#8288;레&#8288;이&#8288;어 | SetDead | isDead — bool |
+| 플&#8288;레&#8288;이&#8288;어 | Hit | isHit — trigger |
+| 몬&#8288;스&#8288;터 | SetMove | isMoving — bool |
+| 몬&#8288;스&#8288;터 | Attack | attack — trigger |
+| 몬&#8288;스&#8288;터 | Hit | hit — trigger |
+| 몬&#8288;스&#8288;터 | Dead | Dead — trigger |
 
 파라미터는 대소문자를 구분합니다. 플레이어와 몬스터의 피격·사망 파라미터 이름이 서로 다릅니다.
 

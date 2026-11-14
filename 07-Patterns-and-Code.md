@@ -22,27 +22,27 @@ Assets/02_Scripts/
 
 ## 구현에서 확인되는 구성 방식
 
-| 방식 | 적용 위치 | 동작 |
+| 방&#8288;식 | 적&#8288;용&nbsp;위&#8288;치 | 동&#8288;작 |
 |---|---|---|
-| 싱글턴 형태의 접근 | UserManager, SoundManager, SceneLoadManager, BattleManager | static Instance 제공 |
-| ScriptableObject 데이터 분리 | Data, Assets/06_Data | 수치·프리팹 참조와 실행 로직 분리 |
-| 상속 | Character → Player / Monster, Prop → Pillar | 공통 상태·피해 처리 재사용 |
-| 상태 머신 | MonsterAI, Pillar | enum과 switch 기반 상태 처리 |
-| 오브젝트 풀 | SpawnManager, DropManager, DamageTextManager | 빈번하게 쓰는 객체 재사용 |
-| 이벤트 알림 | Character.StatBarChange | 스탯 변경을 구독자에게 알림 |
-| partial 클래스 | SoundManager / SoundManager_AudioMixer | 재생과 믹서 코드를 파일로 분리 |
+| 싱&#8288;글&#8288;턴&nbsp;형&#8288;태&#8288;의&nbsp;접&#8288;근 | UserManager,<br>SoundManager,<br>SceneLoadManager,<br>BattleManager | static Instance 제&#8288;공 |
+| ScriptableObject<br>데&#8288;이&#8288;터 분&#8288;리 | Data,<br>Assets/06_Data | 수&#8288;치·프&#8288;리&#8288;팹 참&#8288;조&#8288;와 실&#8288;행 로&#8288;직 분&#8288;리 |
+| 상&#8288;속 | Character → Player /<br>Monster,<br>Prop → Pillar | 공&#8288;통 상&#8288;태·피&#8288;해 처&#8288;리 재&#8288;사&#8288;용 |
+| 상&#8288;태&nbsp;머&#8288;신 | MonsterAI,<br>Pillar | enum과 switch 기&#8288;반 상&#8288;태 처&#8288;리 |
+| 오&#8288;브&#8288;젝&#8288;트&nbsp;풀 | SpawnManager,<br>DropManager,<br>DamageTextManager | 빈&#8288;번&#8288;하&#8288;게 쓰&#8288;는 객&#8288;체 재&#8288;사&#8288;용 |
+| 이&#8288;벤&#8288;트&nbsp;알&#8288;림 | Character.StatBarChange | 스&#8288;탯 변&#8288;경&#8288;을 구&#8288;독&#8288;자&#8288;에&#8288;게 알&#8288;림 |
+| partial&nbsp;클&#8288;래&#8288;스 | SoundManager /<br>SoundManager_AudioMixer | 재&#8288;생&#8288;과 믹&#8288;서 코&#8288;드&#8288;를 파&#8288;일&#8288;로 분&#8288;리 |
 
 풀의 생성과 반환 흐름은 [메모리 및 오브젝트 풀링](12-Memory-and-Pooling)을 참고하세요.
 
 ## 변경 시 확인할 연결
 
-| 변경 대상 | 함께 확인할 부분 |
+| 변&#8288;경&nbsp;대&#8288;상 | 함&#8288;께&nbsp;확&#8288;인&#8288;할&nbsp;부&#8288;분 |
 |---|---|
-| 스킬 데이터 필드 | PlayerSkillManager, PlayerSkillObject, SkillSlotUI |
-| 스탯 enum | Character, Player, PassiveSkillManager, UI |
-| 씬 enum | Build Settings 순서, SceneLoading |
-| 몬스터 ID | MonsterData, SpawnManager의 풀 사전 |
-| 로컬라이제이션 키 | 데이터 에셋의 문자열 키, String Tables |
+| 스&#8288;킬&nbsp;데&#8288;이&#8288;터&nbsp;필&#8288;드 | PlayerSkillManager,<br>PlayerSkillObject,<br>SkillSlotUI |
+| 스&#8288;탯&nbsp;enum | Character,<br>Player,<br>PassiveSkillManager,<br>UI |
+| 씬&nbsp;enum | Build Settings 순&#8288;서,<br>SceneLoading |
+| 몬&#8288;스&#8288;터&nbsp;ID | MonsterData,<br>SpawnManager의 풀 사&#8288;전 |
+| 로&#8288;컬&#8288;라&#8288;이&#8288;제&#8288;이&#8288;션&nbsp;키 | 데&#8288;이&#8288;터 에&#8288;셋&#8288;의 문&#8288;자&#8288;열 키,<br>String Tables |
 
 ### 근거 자료
 
