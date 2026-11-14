@@ -2,7 +2,7 @@
 
 ### SLIME RAISING
 
-[🏠 게임 개요 및 홈](https://github.com/mjoon31/slime-raising/wiki)
+[🏠 게임 개요 및 홈](https://github.com/mjoon31/slime-raising/wiki)<br>
 [📚 프로젝트 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
 ---

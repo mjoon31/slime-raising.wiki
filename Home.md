@@ -59,7 +59,7 @@
 ## 🔄 게임 진행 흐름
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     A[로비] --> B[전투 · 스킬 선택]
     B --> C[몬스터 처치 · 경험치]
     C --> D[레벨업 · 스킬 조합]
