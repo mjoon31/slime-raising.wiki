@@ -10,14 +10,14 @@
 
 | 데이터 | 주요 필드 | 용도 |
 |---|---|---|
-| ActiveSkillData | skillType, skillPrefab, maxLevel, count, damage, range, radius, speed, hitInterval, duration, cooldown | 액티브 스킬 |
-| PassiveSkillData | passiveType, maxLevel, valuePerLevel | 패시브 성장 |
-| MonsterData | monsterID, monsterType, prefab, maxHp, atk, def, moveSpeed, attackRange, attackCooldown, rewardExp | 일반·보스 몬스터 |
-| RoundData / WaveData | roundNumber, waves, normalMonsters, spawnBoss, bossMonster | 라운드·웨이브 |
-| AbilityData | abilityType, unlockLevel, unlockCost, bonusValue | 영구 강화 |
-| PropData | propID, propType, prefab, maxHp | 맵 오브젝트 |
-| ExpGemData | prefab, minExp | 경험치 보석 구간 |
-| UserData | userName, userLevel, userExp, userMaxExp, gold | 유저 상태 |
+| ActiveSkillData | skillType, skillPrefab, maxLevel, count, damage, range, radius, speed, hitInterval, duration, cooldown | 액&#8288;티&#8288;브&nbsp;스&#8288;킬 |
+| PassiveSkillData | passiveType, maxLevel, valuePerLevel | 패&#8288;시&#8288;브&nbsp;성&#8288;장 |
+| MonsterData | monsterID, monsterType, prefab, maxHp, atk, def, moveSpeed, attackRange, attackCooldown, rewardExp | 일&#8288;반&#8288;·&#8288;보&#8288;스&nbsp;몬&#8288;스&#8288;터 |
+| RoundData / WaveData | roundNumber, waves, normalMonsters, spawnBoss, bossMonster | 라&#8288;운&#8288;드&#8288;·&#8288;웨&#8288;이&#8288;브 |
+| AbilityData | abilityType, unlockLevel, unlockCost, bonusValue | 영&#8288;구&nbsp;강&#8288;화 |
+| PropData | propID, propType, prefab, maxHp | 맵&nbsp;오&#8288;브&#8288;젝&#8288;트 |
+| ExpGemData | prefab, minExp | 경&#8288;험&#8288;치&nbsp;보&#8288;석&nbsp;구&#8288;간 |
+| UserData | userName, userLevel, userExp, userMaxExp, gold | 유&#8288;저&nbsp;상&#8288;태 |
 
 `UserData`는 직렬화 가능한 일반 클래스이며 나머지 표의 데이터 에셋은 ScriptableObject 기반입니다.
 
