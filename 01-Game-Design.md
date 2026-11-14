@@ -4,6 +4,8 @@
 
 > **게임 기획** · Slime Raising Wiki
 
+**📄 기획서 PDF** · [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/game-design.pdf) · [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/game-design.pdf)
+
 ## 게임 개요
 
 | 항목 | 내용 |

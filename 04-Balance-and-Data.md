@@ -4,6 +4,8 @@
 
 > **게임 기획** · Slime Raising Wiki
 
+**📄 데이터테이블 PDF** · [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/data-tables.pdf) · [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/data-tables.pdf)
+
 ## 데이터 구조
 
 | 데이터 | 주요 필드 | 용도 |

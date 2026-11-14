@@ -4,6 +4,8 @@
 
 > **개발 및 아키텍처** · Slime Raising Wiki
 
+**📄 기술개발문서 PDF** · [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/technical-development.pdf) · [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/technical-development.pdf)
+
 ## 구성
 
 아래 그림은 실제 클래스 참조와 책임을 요약한 구조도입니다.

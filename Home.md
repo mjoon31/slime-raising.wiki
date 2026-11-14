@@ -22,6 +22,8 @@
 
 기획부터 캐릭터·전투·스킬·진행·UI·사운드·로컬 저장까지 직접 구현한 개인 프로젝트입니다.
 
+**📄 소개문서 PDF** · [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/introduction.pdf) · [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/introduction.pdf)
+
 | 장르 | 플랫폼 | 개발 형태 | 개발 기간 |
 |---|---|---|---|
 | 2D 액션 로그라이크 RPG | Android | 개인 프로젝트 | 2026.03.18 ~ 2026.09.30 |
