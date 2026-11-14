@@ -47,7 +47,8 @@ flowchart TD
 
 ## 씬을 넘어 유지되는 매니저
 
-`UserManager`, `SceneLoadManager`, `SoundManager`는 `Instance`와 `DontDestroyOnLoad`를 사용합니다. 전투 씬의 `BattleManager`는 전투 상태를 제어하고 파괴 시 정적 참조를 해제합니다.
+`UserManager`, `SceneLoadManager`, `SoundManager`는 `Instance`와 `DontDestroyOnLoad`를 사용합니다. 
+전투 씬의 `BattleManager`는 전투 상태를 제어하고 파괴 시 정적 참조를 해제합니다.
 
 ## 데이터 저장 흐름
 
@@ -59,7 +60,8 @@ flowchart LR
     D --> E[다음 실행에서 로드]
 ~~~
 
-`UserManager`는 유저 이름·레벨·골드·경험치와 표시·볼륨 옵션을 저장합니다. 어빌리티 구매 여부는 종류와 단계별 키로 기록합니다.
+`UserManager`는 유저 이름·레벨·골드·경험치와 표시·볼륨 옵션을 저장합니다. 
+어빌리티 구매 여부는 종류와 단계별 키로 기록합니다.
 
 ### 근거 자료
 
