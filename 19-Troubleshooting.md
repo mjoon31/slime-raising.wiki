@@ -2,7 +2,7 @@
 
 # 🧯 트러블슈팅 및 이슈 해결
 
-> **규약 및 트러블슈팅** · Slime Raising Wiki
+> **트러블슈팅** · Slime Raising Wiki
 
 ## 커밋에서 확인되는 수정 이력
 
@@ -15,10 +15,6 @@
 | 2026.09.30 | 웨이브 UI에 11이 표시됨 | 10으로 표기 수정 | [cc71fac](https://github.com/mjoon31/slime-raising/commit/cc71fac72e4ee8fb3823d13159ab6fff5cc42113) |
 | 2026.09.30 | 보상 UI 잘림·타이틀 로고 늘어짐 | 표시 수정 기록 | [cc71fac](https://github.com/mjoon31/slime-raising/commit/cc71fac72e4ee8fb3823d13159ab6fff5cc42113) |
 | 2026.09.30 | 배틀 시작 전 스킬 선택 시 BGM 미재생 | 재생 문제 수정 기록 | [cc71fac](https://github.com/mjoon31/slime-raising/commit/cc71fac72e4ee8fb3823d13159ab6fff5cc42113) |
-
-## 상세 원인 분석 및 재현 절차
-
-## Jira 프로젝트 및 이슈 링크
 
 ## GitHub 이슈
 

@@ -32,7 +32,7 @@ Assets/02_Scripts/
 | 이벤트 알림 | Character.StatBarChange | 스탯 변경을 구독자에게 알림 |
 | partial 클래스 | SoundManager / SoundManager_AudioMixer | 재생과 믹서 코드를 파일로 분리 |
 
-전용 팩토리 클래스를 두는 구조 대신, 매니저 내부 생성 메서드와 풀 생성 콜백이 객체 생성을 담당합니다. 상세 흐름은 [메모리 및 팩토리 패턴구조](12-Memory-and-Factory)를 참고하세요.
+풀의 생성과 반환 흐름은 [메모리 및 오브젝트 풀링](12-Memory-and-Pooling)을 참고하세요.
 
 ## 변경 시 확인할 연결
 

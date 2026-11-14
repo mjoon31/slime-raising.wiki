@@ -16,27 +16,21 @@
 
 **🏗️ 개발 및 아키텍처**
 
-- [🛠️ 개발환경 구축 가이드](https://github.com/mjoon31/slime-raising/wiki/05-Development-Setup)
 - [🏗️ 전체 시스템 아키텍처](https://github.com/mjoon31/slime-raising/wiki/06-System-Architecture)
 - [🧩 디자인 패턴 및 코드 구조](https://github.com/mjoon31/slime-raising/wiki/07-Patterns-and-Code)
 - [🔀 상태머신 FSM 구현 명세](https://github.com/mjoon31/slime-raising/wiki/08-FSM)
-- [♻️ 메모리 및 팩토리 패턴구조](https://github.com/mjoon31/slime-raising/wiki/12-Memory-and-Factory)
-- [🧱 UI 아키텍처 · MVP / MVC](https://github.com/mjoon31/slime-raising/wiki/09-MVP-MVC)
+- [♻️ 메모리 및 오브젝트 풀링](https://github.com/mjoon31/slime-raising/wiki/12-Memory-and-Pooling)
 
 **🎨 아트 및 에셋**
 
-- [🎨 에셋 파이프라인 및 명명 규칙](https://github.com/mjoon31/slime-raising/wiki/10-Assets)
-- [🎞️ 애니메이션 및 리깅 가이드](https://github.com/mjoon31/slime-raising/wiki/11-Animation)
+- [🎨 에셋 분류](https://github.com/mjoon31/slime-raising/wiki/10-Assets)
+- [🎞️ 애니메이션](https://github.com/mjoon31/slime-raising/wiki/11-Animation)
 - [🔊 사운드 및 리소스 관리](https://github.com/mjoon31/slime-raising/wiki/13-Audio-and-Resources)
 
-**📦 빌드 최적화 및 QA**
+**📦 최적화**
 
-- [⚡ 프로파일러 및 메모리 최적화](https://github.com/mjoon31/slime-raising/wiki/14-Profiling-and-Optimization)
-- [📦 타깃 플랫폼 빌드 가이드](https://github.com/mjoon31/slime-raising/wiki/15-Build)
-- [✅ 테스트 및 QA 체크리스트](https://github.com/mjoon31/slime-raising/wiki/16-QA)
+- [⚡ 메모리 최적화](https://github.com/mjoon31/slime-raising/wiki/14-Profiling-and-Optimization)
 
-**📐 규약 및 트러블슈팅**
+**📐 트러블슈팅**
 
-- [📐 코딩 컨벤션](https://github.com/mjoon31/slime-raising/wiki/17-Code-Conventions)
-- [🌿 Git 브랜치 및 커밋 규칙](https://github.com/mjoon31/slime-raising/wiki/18-Git-Workflow)
 - [🧯 트러블슈팅 및 이슈 해결](https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting)

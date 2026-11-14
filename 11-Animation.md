@@ -1,6 +1,6 @@
 [🏠 홈](https://github.com/mjoon31/slime-raising/wiki) · [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
-# 🎞️ 애니메이션 및 리깅 가이드
+# 🎞️ 애니메이션
 
 > **아트 및 에셋** · Slime Raising Wiki
 
@@ -23,10 +23,6 @@
 ## 몬스터 방향 반전
 
 `MonsterAnimator.SetFlip`은 `scaleFlip` Transform의 X 스케일 부호를 이동 방향에 맞게 변경합니다. 이동량이 작으면 방향 갱신을 생략합니다.
-
-## 리깅 가이드
-
-## 애니메이션 제작 규격
 
 ### 근거 자료
 

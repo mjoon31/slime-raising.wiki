@@ -35,12 +35,6 @@
 <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_6.jpg" width="230" alt="영구 능력 강화"/>
 </p>
 
-## 정식 기획서 원본
-
-## 타깃 이용자 및 기획 의도
-
-## 콘텐츠 확장 계획
-
 ### 근거 자료
 
 [프로젝트 README](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/README.md) · [Player](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/Player.cs) · [UserManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/UserManager.cs)

@@ -59,8 +59,6 @@ flowchart LR
 
 `UserManager`는 유저 이름·레벨·골드·경험치와 표시·볼륨 옵션을 저장합니다. 어빌리티 구매 여부는 종류와 단계별 키로 기록합니다.
 
-## 로그인 및 계정 인증 아키텍처
-
 ### 근거 자료
 
 [UserManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/UserManager.cs) · [BattleManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/BattleManager.cs) · [씬 매니저](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Scene%20Manager/SceneLoadManager.cs) · [언어 매니저](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/LanguageManager.cs)

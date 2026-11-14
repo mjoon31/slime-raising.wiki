@@ -75,10 +75,10 @@ flowchart TD
 | 분야 | 살펴볼 내용 | 바로가기 |
 |---|---|---|
 | 🎮 게임 기획 | 게임 개요, 코어 루프, 맵·라운드, 밸런스 데이터 | [기획서](https://github.com/mjoon31/slime-raising/wiki/01-Game-Design) |
-| 🏗️ 개발 및 아키텍처 | 환경, 시스템 구성, 코드 구조, FSM, 메모리, UI 아키텍처 | [시스템 구조](https://github.com/mjoon31/slime-raising/wiki/06-System-Architecture) |
+| 🏗️ 개발 및 아키텍처 | 시스템 구성, 코드 구조, FSM, 메모리 및 풀링 | [시스템 구조](https://github.com/mjoon31/slime-raising/wiki/06-System-Architecture) |
 | 🎨 아트 및 에셋 | 폴더 분류, 애니메이션, 사운드, 로컬라이제이션 | [에셋](https://github.com/mjoon31/slime-raising/wiki/10-Assets) |
-| 📦 빌드 최적화 및 QA | 풀링·활성 수 제한, Android 빌드, 테스트 기록 | [최적화](https://github.com/mjoon31/slime-raising/wiki/14-Profiling-and-Optimization) |
-| 📐 규약 및 트러블슈팅 | 코딩 규약, Git 관리, 실제 수정 이력 | [수정 이력](https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting) |
+| 📦 최적화 | 풀링, 활성 개체 수 제한, 자원 정리 | [최적화](https://github.com/mjoon31/slime-raising/wiki/14-Profiling-and-Optimization) |
+| 📐 트러블슈팅 | 커밋에서 확인되는 실제 수정 이력 | [수정 이력](https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting) |
 
 [📚 전체 목차 열기](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
@@ -94,4 +94,4 @@ flowchart TD
 
 이 위키는 프로젝트 README, 코드, 데이터 에셋, 커밋 기록과 로컬 게임 화면·영상을 바탕으로 작성했습니다. 코드 설명의 기준은 [main · 8f75674](https://github.com/mjoon31/slime-raising/commit/8f75674664926a8bc33aed58921a5398cf2843c6)입니다. 코드 구조도는 확인된 구현을 요약해 작성했습니다.
 
-자료가 없는 항목은 제목 또는 빈 표로 남겨 두었습니다. 선언 기본값과 Inspector 설정값은 구분하며, 성능 측정치·QA 통과 결과·미확인 기능은 작성하지 않았습니다.
+코드의 선언 기본값과 Inspector 설정값을 구분해 기록했습니다.
