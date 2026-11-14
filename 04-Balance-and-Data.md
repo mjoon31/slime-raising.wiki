@@ -10,14 +10,14 @@
 
 | 데&#8288;이&#8288;터 | 주&#8288;요&nbsp;필&#8288;드 | 용&#8288;도 |
 |---|---|---|
-| ActiveSkillData | skillType, skillPrefab, maxLevel, count,<br>damage, range, radius, speed, hitInterval,<br>duration, cooldown | 액&#8288;티&#8288;브&nbsp;스&#8288;킬 |
+| ActiveSkillData | skillType, skillPrefab, maxLevel, count, damage, range, radius, speed, hitInterval, duration, cooldown | 액&#8288;티&#8288;브&nbsp;스&#8288;킬 |
 | PassiveSkillData | passiveType, maxLevel, valuePerLevel | 패&#8288;시&#8288;브&nbsp;성&#8288;장 |
-| MonsterData | monsterID, monsterType, prefab, maxHp, atk,<br>def, moveSpeed, attackRange,<br>attackCooldown, rewardExp | 일&#8288;반·보&#8288;스&nbsp;몬&#8288;스&#8288;터 |
-| RoundData /<br>WaveData | roundNumber, waves, normalMonsters,<br>spawnBoss, bossMonster | 라&#8288;운&#8288;드·웨&#8288;이&#8288;브 |
-| AbilityData | abilityType, unlockLevel, unlockCost,<br>bonusValue | 영&#8288;구&nbsp;강&#8288;화 |
+| MonsterData | monsterID, monsterType, prefab, maxHp, atk, def, moveSpeed, attackRange, attackCooldown, rewardExp | 일&#8288;반·보&#8288;스&nbsp;몬&#8288;스&#8288;터 |
+| RoundData&nbsp;/&nbsp;WaveData | roundNumber, waves, normalMonsters, spawnBoss, bossMonster | 라&#8288;운&#8288;드·웨&#8288;이&#8288;브 |
+| AbilityData | abilityType, unlockLevel, unlockCost, bonusValue | 영&#8288;구&nbsp;강&#8288;화 |
 | PropData | propID, propType, prefab, maxHp | 맵&nbsp;오&#8288;브&#8288;젝&#8288;트 |
 | ExpGemData | prefab, minExp | 경&#8288;험&#8288;치&nbsp;보&#8288;석&nbsp;구&#8288;간 |
-| UserData | userName, userLevel, userExp, userMaxExp,<br>gold | 유&#8288;저&nbsp;상&#8288;태 |
+| UserData | userName, userLevel, userExp, userMaxExp, gold | 유&#8288;저&nbsp;상&#8288;태 |
 
 `UserData`는 직렬화 가능한 일반 클래스이며 나머지 표의 데이터 에셋은 ScriptableObject 기반입니다.
 
