@@ -25,7 +25,7 @@ Assets/02_Scripts/
 | 방&#8288;식 | 적&#8288;용&nbsp;위&#8288;치 | 동&#8288;작 |
 |---|---|---|
 | 싱&#8288;글&#8288;턴&nbsp;형&#8288;태&#8288;의&nbsp;접&#8288;근 | UserManager,&nbsp;SoundManager,<br>SceneLoadManager,&nbsp;BattleManager | static&nbsp;Instance&nbsp;제&#8288;공 |
-| ScriptableObject&nbsp;데&#8288;이&#8288;터&nbsp;분&#8288;리 | Data,&nbsp;Assets/06_Data | 수&#8288;치·프&#8288;리&#8288;팹&nbsp;참&#8288;조&#8288;와&nbsp;실&#8288;행&nbsp;로&#8288;직&nbsp;분&#8288;리 |
+| ScriptableObject&nbsp;데&#8288;이&#8288;터&nbsp;분&#8288;리 | Data,&nbsp;Assets/06_Data | 수&#8288;치&#8288;·&#8288;프&#8288;리&#8288;팹&nbsp;참&#8288;조&#8288;와<br>실&#8288;행&nbsp;로&#8288;직&nbsp;분&#8288;리 |
 | 상&#8288;속 | Character&nbsp;→&nbsp;Player&nbsp;/&nbsp;Monster,&nbsp;Prop&nbsp;→&nbsp;Pillar | 공&#8288;통&nbsp;상&#8288;태·피&#8288;해&nbsp;처&#8288;리&nbsp;재&#8288;사&#8288;용 |
 | 상&#8288;태&nbsp;머&#8288;신 | MonsterAI,&nbsp;Pillar | enum과&nbsp;switch&nbsp;기&#8288;반&nbsp;상&#8288;태&nbsp;처&#8288;리 |
 | 오&#8288;브&#8288;젝&#8288;트&nbsp;풀 | SpawnManager,&nbsp;DropManager,&nbsp;DamageTextManager | 빈&#8288;번&#8288;하&#8288;게&nbsp;쓰&#8288;는&nbsp;객&#8288;체&nbsp;재&#8288;사&#8288;용 |
