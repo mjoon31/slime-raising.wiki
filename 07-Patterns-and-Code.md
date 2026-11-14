@@ -1,0 +1,49 @@
+[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) · [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
+
+# 🧩 디자인 패턴 및 코드 구조
+
+> **개발 및 아키텍처** · Slime Raising Wiki
+
+## 코드 디렉터리
+
+~~~text
+Assets/02_Scripts/
+├─ Camera/
+├─ Characters/
+│  ├─ Player/
+│  └─ Monster/
+├─ Data/
+├─ Manager/
+├─ Map/
+├─ Scene Manager/
+├─ Skill/
+└─ UI/
+~~~
+
+## 구현에서 확인되는 구성 방식
+
+| 방식 | 적용 위치 | 동작 |
+|---|---|---|
+| 싱글턴 형태의 접근 | UserManager, SoundManager, SceneLoadManager, BattleManager | static Instance 제공 |
+| ScriptableObject 데이터 분리 | Data, Assets/06_Data | 수치·프리팹 참조와 실행 로직 분리 |
+| 상속 | Character → Player / Monster, Prop → Pillar | 공통 상태·피해 처리 재사용 |
+| 상태 머신 | MonsterAI, Pillar | enum과 switch 기반 상태 처리 |
+| 오브젝트 풀 | SpawnManager, DropManager, DamageTextManager | 빈번하게 쓰는 객체 재사용 |
+| 이벤트 알림 | Character.StatBarChange | 스탯 변경을 구독자에게 알림 |
+| partial 클래스 | SoundManager / SoundManager_AudioMixer | 재생과 믹서 코드를 파일로 분리 |
+
+전용 팩토리 클래스를 두는 구조 대신, 매니저 내부 생성 메서드와 풀 생성 콜백이 객체 생성을 담당합니다. 상세 흐름은 [메모리 및 팩토리 패턴구조](12-Memory-and-Factory)를 참고하세요.
+
+## 변경 시 확인할 연결
+
+| 변경 대상 | 함께 확인할 부분 |
+|---|---|
+| 스킬 데이터 필드 | PlayerSkillManager, PlayerSkillObject, SkillSlotUI |
+| 스탯 enum | Character, Player, PassiveSkillManager, UI |
+| 씬 enum | Build Settings 순서, SceneLoading |
+| 몬스터 ID | MonsterData, SpawnManager의 풀 사전 |
+| 로컬라이제이션 키 | 데이터 에셋의 문자열 키, String Tables |
+
+### 근거 자료
+
+[스크립트 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts) · [Character](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Character.cs) · [SoundManager partial](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SoundManager_AudioMixer.cs) · [풀 생성](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs)
