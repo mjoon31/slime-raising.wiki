@@ -1,4 +1,4 @@
-[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) · [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
+[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) | [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
 # 📚 프로젝트 전체 목차
 
@@ -24,7 +24,7 @@
 
 ## 🎨 아트 및 에셋
 
-리소스·애니메이션·오디오
+리소스, 애니메이션, 오디오
 
 - [🎨 에셋 분류](https://github.com/mjoon31/slime-raising/wiki/10-Assets)
 - [🎞️ 애니메이션](https://github.com/mjoon31/slime-raising/wiki/11-Animation)

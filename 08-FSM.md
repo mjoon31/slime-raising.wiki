@@ -1,8 +1,8 @@
-[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) · [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
+[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) | [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
 # 🔀 상태머신 FSM 구현 명세
 
-> **개발 및 아키텍처** · Slime Raising Wiki
+> **개발 및 아키텍처** | Slime Raising Wiki
 
 ## 몬스터 FSM
 
@@ -49,4 +49,4 @@ stateDiagram-v2
 
 ### 근거 자료
 
-[MonsterAI](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAi.cs) · [MonsterAttack](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAttack.cs) · [Pillar](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Map/Pillar.cs)
+[MonsterAI](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAi.cs) | [MonsterAttack](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAttack.cs) | [Pillar](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Map/Pillar.cs)

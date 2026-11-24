@@ -1,8 +1,8 @@
-[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) · [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
+[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) | [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
 # 🎞️ 애니메이션
 
-> **아트 및 에셋** · Slime Raising Wiki
+> **아트 및 에셋** | Slime Raising Wiki
 
 ## 애니메이션 구성
 
@@ -19,7 +19,7 @@
 | 몬&#8288;스&#8288;터 | Hit | hit — trigger |
 | 몬&#8288;스&#8288;터 | Dead | Dead — trigger |
 
-파라미터는 대소문자를 구분합니다. 플레이어와 몬스터의 피격·사망 파라미터 이름이 서로 다릅니다.
+파라미터는 대소문자를 구분합니다. 플레이어와 몬스터의 피격, 사망 파라미터 이름이 서로 다릅니다.
 
 ## 몬스터 방향 반전
 
@@ -28,4 +28,4 @@
 
 ### 근거 자료
 
-[애니메이션 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/05_Animation/Characters) · [PlayerAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/PlayerAnimator.cs) · [MonsterAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAnimator.cs)
+[애니메이션 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/05_Animation/Characters) | [PlayerAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/PlayerAnimator.cs) | [MonsterAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAnimator.cs)
