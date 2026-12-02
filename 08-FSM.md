@@ -1,9 +1,10 @@
-[🏠 홈](https://github.com/mjoon31/slime-raising/wiki) | [📚 전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
+[홈](https://github.com/mjoon31/slime-raising/wiki/Home) | [전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)
 
-# 🔀 상태머신 FSM 구현 명세
+# 상태머신 FSM 구현 명세
 
-> **개발 및 아키텍처** | Slime Raising Wiki
+> 개발 및 아키텍처
 
+몬스터는 공격 거리와 사망 여부에 따라 상태를 전환합니다. 이동에서 공격으로 바뀌는 조건을 실제 AI 코드와 함께 확인할 수 있습니다.
 ## 몬스터 FSM
 
 `MonsterAI`의 `MonsterState`는 Idle, Move, Attack, Dead로 구성됩니다.
@@ -20,12 +21,12 @@ stateDiagram-v2
     Attack --> Dead: 사망 판정
 ~~~
 
-| 상&#8288;태 | 확&#8288;인&#8288;되&#8288;는&nbsp;처&#8288;리 |
+| 상태 | 확인되는 처리 |
 |---|---|
-| Idle | 이&#8288;동 정&#8288;지, 공&#8288;격 정&#8288;지 |
-| Move | 타&#8288;깃 방&#8288;향&#8288;으&#8288;로 Rigidbody2D 속&#8288;도 적&#8288;용 |
-| Attack | 이&#8288;동 정&#8288;지, MonsterAttack.TryAttack 호&#8288;출 |
-| Dead | AI 중&#8288;지, 사&#8288;망 애&#8288;니&#8288;메&#8288;이&#8288;션 |
+| Idle | 이동 정지, 공격 정지 |
+| Move | 타깃 방향으로 Rigidbody2D 속도 적용 |
+| Attack | 이동 정지, MonsterAttack.TryAttack 호출 |
+| Dead | AI 중지, 사망 애니메이션 |
 
 전투가 종료되거나 타깃이 없으면 이동을 중지합니다. 상태 갱신은 타깃 거리와 `MonsterData.attackRange`를 사용합니다.
 
@@ -39,14 +40,19 @@ stateDiagram-v2
     RuneActive --> Base: 제한시간 초과
 ~~~
 
-| 상&#8288;태 | 표&#8288;시&#8288;와&nbsp;동&#8288;작 |
+| 상태 | 표시와 동작 |
 |---|---|
-| Base | 기&#8288;본 비&#8288;석 표&#8288;시, 체&#8288;력 바 숨&#8288;김 |
-| RuneActive | 룬 비&#8288;석&#8288;과 체&#8288;력 바 표&#8288;시, 피&#8288;해 허&#8288;용 |
-| Broken | 파&#8288;괴 비&#8288;석 표&#8288;시, 성&#8288;공 시 이&#8288;벤&#8288;트 스&#8288;킬 시&#8288;작 |
+| Base | 기본 비석 표시, 체력 바 숨김 |
+| RuneActive | 룬 비석과 체력 바 표시, 피해 허용 |
+| Broken | 파괴 비석 표시, 성공 시 이벤트 스킬 시작 |
 
 `Pillar.CanTakeDamage()`는 RuneActive 여부를 반환합니다. 두 번째 라운드 인덱스에서 활성화할 때 최대 HP에 2.7배 보정을 적용하는 코드가 있습니다.
 
 ### 근거 자료
 
 [MonsterAI](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAi.cs) | [MonsterAttack](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAttack.cs) | [Pillar](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Map/Pillar.cs)
+
+
+[플레이 영상에서 동작 확인](https://mjoon31.github.io/mjoon31/projects/slime-raising/#gameplay)
+
+다음 문서 | [메모리 및 오브젝트 풀링](https://github.com/mjoon31/slime-raising/wiki/12-Memory-and-Pooling)
