@@ -35,6 +35,12 @@ Assets/02_Scripts/
 
 풀의 생성과 반환 흐름은 [메모리 및 오브젝트 풀링](12-Memory-and-Pooling)을 참고하세요.
 
+## 상태 변경과 자료구조
+
+스탯 값은 캐릭터가 변경하고 체력 표시는 변경 이벤트를 구독합니다. 피해 처리 코드가 UI를 직접 찾지 않아도 표시를 갱신할 수 있습니다. [캐릭터 상태와 알림](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Character.cs#L121-L152)
+
+몬스터는 ID로 풀을 찾고, 경험치 잼은 종류별 큐에서 꺼내고 되돌립니다. 같은 재사용 목적이라도 종류별 조회와 인스턴스 대기에 필요한 자료구조가 다릅니다. [풀의 생성과 정리](12-Memory-and-Pooling)
+
 ## 변경 시 확인할 연결
 
 | 변경 대상 | 함께 확인할 부분 |

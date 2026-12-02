@@ -24,9 +24,15 @@ flowchart TD
 
 풀 제거를 한 프레임 뒤로 미뤄 Release 처리 도중 Clear가 겹치는 것을 피하는 구조입니다.
 
+생성이 끝난 ID와 활성 수를 함께 검사하므로 다른 종류의 몬스터가 전투에 남아 있어도 해당 풀만 정리할 수 있습니다. [종료 조건과 다음 프레임 재검사](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/SpawnManager.cs#L409-L459)
+
 ## 경험치 잼 및 피해량 표시
 
-`DropManager`는 경험치 잼을 종류별 Queue로 재사용하고 활성 잼 수를 제한합니다. `DamageTextManager`는 피해량 텍스트 풀을 관리합니다. 모든 스킬, 이펙트에 같은 풀 구현이 적용된 것은 아닙니다.
+`DropManager`는 경험치 잼을 종류별 Queue로 재사용하고 활성 잼 수를 제한합니다. `DamageTextManager`는 피해량 텍스트 풀을 관리합니다. 경험치 잼은 회수 시 비활성화하고 종류별 큐에 다시 넣습니다.
+
+### 사망 효과의 반환 경로
+
+몬스터가 죽으면 `SpawnDeathEffect`가 효과를 활성화합니다. 이 메서드는 `ReleaseDeadEffect(effect)`가 돌려주는 열거자를 실행하거나 순회하지 않습니다. 따라서 이 경로에서는 대기 뒤 비활성화와 큐 재등록이 실행되지 않습니다. 기기에서 효과가 얼마나 누적되는지는 측정하지 않았습니다. [사망 시 호출](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Monster/Monster.cs#L247) | [생성과 반환 코드](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/DropManager.cs#L66-L95)
 
 ### 근거 자료
 
