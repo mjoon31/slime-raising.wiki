@@ -2,16 +2,19 @@
   <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/AppIcon.png" width="150" height="150" alt="슬라임키우기 앱 아이콘"/>
 </p>
 
-<h1 align="center">슬라임키우기 | Slime Raising</h1>
-<p align="center"><strong>SLIME RAISING, PROJECT WIKI</strong></p>
-<p align="center"><strong>Unity 2022.3.60f1  ,   C#  ,   Android  ,   개인 개발</strong></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/mjoon31/slime-raising">저장소</a>   /  
-<a href="https://github.com/mjoon31/slime-raising/wiki/Contents">전체 목차</a>   /  
-<a href="https://github.com/mjoon31/slime-raising/wiki/06-System-Architecture">시스템 구조</a>   /  
-<a href="https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting">트러블슈팅</a>
-</p>
+# 슬라임키우기 | Slime Raising
+
+### 전투에서 고른 스킬과 전투 후의 영구 강화
+
+**몬스터 처치 | 스킬 선택 | 보스 전투 | 영구 강화**
+
+Unity 2022.3.60f1 | C# | Android | 개인 개발
+
+[저장소](https://github.com/mjoon31/slime-raising) | [전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents) | [시스템 구조](https://github.com/mjoon31/slime-raising/wiki/06-System-Architecture) | [트러블슈팅](https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting)
+
+</div>
 
 ---
 
