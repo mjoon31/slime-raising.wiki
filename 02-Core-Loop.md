@@ -62,7 +62,7 @@ flowchart TD
 
 | 시작 | 성공 | 실패 |
 | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/event-warning.jpg" width="220" alt="WARNING 문구와 남은 시간이 표시된 이벤트 시작 화면"/> | <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/event-success-lightning.jpg" width="220" alt="비석 파괴 후 푸른 번개가 떨어지는 화면"/> | <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/event-failure-monsters.jpg" width="220" alt="이벤트 실패 후 몬스터 무리가 가로로 내려오는 화면"/> |
+| <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/event-warning-clean.png" width="220" alt="WARNING 문구와 남은 시간이 표시된 이벤트 시작 화면"/> | <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/event-success-lightning-clean.png" width="220" alt="비석 파괴 후 푸른 번개가 떨어지는 화면"/> | <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/event-failure-monsters.jpg" width="220" alt="이벤트 실패 후 몬스터 무리가 가로로 내려오는 화면"/> |
 | 경고 표시와 함께 비석 활성화 | 번개로 주변 몬스터 공격 | 내려오는 몬스터 무리 회피 |
 
 `EventManager`의 이벤트 웨이브 기본값은 5, 제한시간 기본값은 45초입니다. 비석을 파괴하면 `Pillar`가 스킬 시작을 요청하고, 시간이 끝나면 `EventSpawnManager`가 몬스터를 소환합니다. 실제 시간과 스킬 수치는 씬과 데이터 에셋의 설정을 따릅니다.
