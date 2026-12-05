@@ -4,7 +4,6 @@
 
 <h1 align="center">슬라임키우기 | Slime Raising</h1>
 <p align="center"><strong>SLIME RAISING, PROJECT WIKI</strong></p>
-<p align="center">작은 슬라임의 전투, 선택, 그리고 성장.</p>
 <p align="center"><strong>Unity 2022.3.60f1  ,   C#  ,   Android  ,   개인 개발</strong></p>
 
 <p align="center">
