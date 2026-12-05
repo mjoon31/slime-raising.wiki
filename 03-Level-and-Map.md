@@ -42,9 +42,13 @@ flowchart LR
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_5.jpg" width="280" alt="10번째 웨이브 보스 전투"/></p>
 
-### 근거 자료
+### 근거자료 클래스
 
-[RoundData / WaveData](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Data/RoundData.cs) | [첫 라운드 데이터](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/06_Data/Round/Round%20Data%201.asset) | [SpawnManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs) | [PillarManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/PillarManager.cs)
+[RoundData / WaveData](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Data/RoundData.cs) | [SpawnManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs) | [PillarManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/PillarManager.cs)
+
+### 관련 설정 및 자료
+
+[첫 라운드 데이터](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/06_Data/Round/Round%20Data%201.asset)
 
 
 다음 문서 | [밸런싱 및 데이터 테이블 명세](https://github.com/mjoon31/slime-raising/wiki/04-Balance-and-Data)

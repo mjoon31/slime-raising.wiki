@@ -48,7 +48,7 @@ stateDiagram-v2
 
 `Pillar.CanTakeDamage()`는 RuneActive 여부를 반환합니다. 두 번째 라운드 인덱스에서 활성화할 때 최대 HP에 2.7배 보정을 적용하는 코드가 있습니다.
 
-### 근거 자료
+### 근거자료 클래스
 
 [MonsterAI](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAi.cs) | [MonsterAttack](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAttack.cs) | [Pillar](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Map/Pillar.cs)
 

@@ -51,9 +51,13 @@ Assets/02_Scripts/
 | 몬스터 ID | MonsterData, SpawnManager의 풀 사전 |
 | 로컬라이제이션 키 | 데이터 에셋의 문자열 키, String Tables |
 
-### 근거 자료
+### 근거자료 클래스
 
-[스크립트 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts) | [Character](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Character.cs) | [SoundManager partial](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SoundManager_AudioMixer.cs) | [풀 생성](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs)
+[Character](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Character.cs) | [SoundManager (AudioMixer)](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SoundManager_AudioMixer.cs) | [SpawnManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs)
+
+### 관련 설정 및 자료
+
+[스크립트 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts)
 
 
 다음 문서 | [상태머신 FSM 구현 명세](https://github.com/mjoon31/slime-raising/wiki/08-FSM)

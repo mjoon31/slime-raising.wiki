@@ -18,7 +18,7 @@
 | Assets/06_Data | ScriptableObject, Localization 데이터 |
 | Assets/07_Audio | 오디오, 믹서 |
 
-### 근거 자료
+### 관련 설정 및 자료
 
 [Assets 구조](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets) | [ThirdParty 제외](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/.gitignore)
 

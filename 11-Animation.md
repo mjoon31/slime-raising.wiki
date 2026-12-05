@@ -27,9 +27,13 @@
 `MonsterAnimator.SetFlip`은 `scaleFlip` Transform의 X 스케일 부호를 이동 방향에 맞게 변경합니다.  
 이동량이 작으면 방향 갱신을 생략합니다.
 
-### 근거 자료
+### 근거자료 클래스
 
-[애니메이션 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/05_Animation/Characters) | [PlayerAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/PlayerAnimator.cs) | [MonsterAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAnimator.cs)
+[PlayerAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/PlayerAnimator.cs) | [MonsterAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAnimator.cs)
+
+### 관련 설정 및 자료
+
+[애니메이션 폴더](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/05_Animation/Characters)
 
 
 [플레이 영상에서 동작 확인](https://mjoon31.github.io/mjoon31/projects/slime-raising/#gameplay)

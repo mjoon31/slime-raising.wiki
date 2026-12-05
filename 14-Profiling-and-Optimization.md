@@ -28,9 +28,9 @@
 
 Inspector에 직렬화된 값은 위 선언 기본값과 다를 수 있습니다. 풀의 최대 보관 크기는 전체 활성 몬스터 수 상한과 별개입니다.
 
-### 근거 자료
+### 근거자료 클래스
 
-[스폰 및 풀 설정](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs) | [잼 제한](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/DropManager.cs) | [전투 종료 정리](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/BattleManager.cs)
+[SpawnManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs) | [DropManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/DropManager.cs) | [BattleManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/BattleManager.cs)
 
 
 다음 문서 | [전체 목차](https://github.com/mjoon31/slime-raising/wiki/Contents)

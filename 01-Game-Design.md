@@ -39,9 +39,13 @@
 <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_6.jpg" width="230" alt="영구 능력 강화"/>
 </p>
 
-### 근거 자료
+### 근거자료 클래스
 
-[프로젝트 README](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/README.md) | [Player](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/Player.cs) | [UserManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/UserManager.cs)
+[Player](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/Player.cs) | [UserManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/UserManager.cs)
+
+### 관련 설정 및 자료
+
+[프로젝트 README](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/README.md)
 
 
 다음 문서 | [코어 루프 및 시스템 기획](https://github.com/mjoon31/slime-raising/wiki/02-Core-Loop)
