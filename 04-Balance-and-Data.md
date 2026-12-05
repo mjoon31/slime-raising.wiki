@@ -10,7 +10,7 @@
 ## 데이터 구조
 
 | 데이터 | 주요 필드 | 용도 |
-|---|---|---|
+|--|---|---|
 | ActiveSkillData | skillType, skillPrefab, maxLevel, count, damage, range, radius, speed, hitInterval, duration, cooldown | 액티브 스킬 |
 | PassiveSkillData | passiveType, maxLevel, valuePerLevel | 패시브 성장 |
 | MonsterData | monsterID, monsterType, prefab, maxHp, atk, def, moveSpeed, attackRange, attackCooldown, rewardExp | 일반, 보스 몬스터 |
