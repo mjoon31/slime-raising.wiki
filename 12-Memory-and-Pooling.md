@@ -32,7 +32,7 @@ flowchart TD
 
 ### 사망 효과의 반환 경로
 
-몬스터가 죽으면 `SpawnDeathEffect`가 효과를 활성화합니다. 이 메서드는 `ReleaseDeadEffect(effect)`가 돌려주는 열거자를 실행하거나 순회하지 않습니다. 따라서 이 경로에서는 대기 뒤 비활성화와 큐 재등록이 실행되지 않습니다. 기기에서 효과가 얼마나 누적되는지는 측정하지 않았습니다. [사망 시 호출](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Monster/Monster.cs#L247) | [생성과 반환 코드](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/DropManager.cs#L66-L95)
+몬스터가 죽으면 `SpawnDeathEffect`가 효과를 활성화합니다. 이 메서드는 `ReleaseDeadEffect(effect)`가 돌려주는 열거자를 실행하거나 순회하지 않습니다. 따라서 이 경로에서는 대기 뒤 비활성화와 큐 재등록이 실행되지 않습니다. [사망 시 호출](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Monster/Monster.cs#L247) | [생성과 반환 코드](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/DropManager.cs#L66-L95)
 
 ### 근거자료 클래스
 

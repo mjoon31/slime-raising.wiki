@@ -15,7 +15,7 @@
 | 3 | Battle | 전투, 스킬, 이벤트, 보스 | 포함 |
 | 4 | End | 씬 파일 존재 | 비활성화 |
 
-`SceneType` 열거형과 Build Settings의 씬 순서를 함께 확인해야 합니다. `SceneLoadManager`는 씬 인덱스를 사용합니다.
+`SceneLoadManager`는 Build Settings에 등록된 씬 인덱스로 씬을 전환합니다.
 
 ## 라운드와 웨이브
 

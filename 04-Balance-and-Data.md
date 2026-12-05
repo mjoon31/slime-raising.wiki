@@ -4,7 +4,7 @@
 
 > 게임 기획
 
-아래 수치는 데이터에 기록한 설정값입니다. 난이도나 성장 속도의 실측 결과는 별도로 확인해야 합니다.
+스킬의 레벨별 수치와 몬스터, 라운드, 영구 강화 데이터를 정리했습니다.
 **📄 데이터테이블 PDF** | [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/data-tables.pdf) | [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/data-tables.pdf)
 
 ## 데이터 구조

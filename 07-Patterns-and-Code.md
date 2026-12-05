@@ -41,9 +41,9 @@ Assets/02_Scripts/
 
 몬스터는 ID로 풀을 찾고, 경험치 잼은 종류별 큐에서 꺼내고 되돌립니다. 같은 재사용 목적이라도 종류별 조회와 인스턴스 대기에 필요한 자료구조가 다릅니다. [풀의 생성과 정리](12-Memory-and-Pooling)
 
-## 변경 시 확인할 연결
+## 데이터와 코드의 연결
 
-| 변경 대상 | 함께 확인할 부분 |
+| 설정 항목 | 연결된 코드와 데이터 |
 |---|---|
 | 스킬 데이터 필드 | PlayerSkillManager, PlayerSkillObject, SkillSlotUI |
 | 스탯 enum | Character, Player, PassiveSkillManager, UI |
