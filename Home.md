@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/AppIcon.png" width="150" alt="슬라임키우기 앱 아이콘"/>
+  <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/AppIcon.png" width="150" height="150" alt="슬라임키우기 앱 아이콘"/>
 </p>
 
-<h1 align="center">슬라임키우기</h1>
+<h1 align="center">슬라임키우기 | Slime Raising</h1>
 <p align="center"><strong>SLIME RAISING, PROJECT WIKI</strong></p>
 <p align="center">작은 슬라임의 전투, 선택, 그리고 성장.</p>
 <p align="center"><strong>Unity 2022.3.60f1  ,   C#  ,   Android  ,   개인 개발</strong></p>
