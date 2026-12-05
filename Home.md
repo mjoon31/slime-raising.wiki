@@ -18,13 +18,13 @@
 
 ## 처음 읽는 순서
 
-<p><a href="https://github.com/mjoon31/slime-raising/wiki/02-Core-Loop"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-02-Core-Loop-main.png?v=4" width="180" height="28" alt="코어 루프 및 시스템 기획"></a><br>
+<p><a href="https://github.com/mjoon31/slime-raising/wiki/02-Core-Loop"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-02-Core-Loop-main-a766793d.svg" alt="코어 루프 및 시스템 기획"></a><br>
 　전투 중 스킬 선택부터 전투 후 보상과 영구 강화까지 이어지는 흐름입니다.</p>
 
-<p><a href="https://github.com/mjoon31/slime-raising/wiki/12-Memory-and-Pooling"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-12-Memory-and-Pooling-main.png?v=4" width="177" height="28" alt="메모리 및 오브젝트 풀링"></a><br>
+<p><a href="https://github.com/mjoon31/slime-raising/wiki/12-Memory-and-Pooling"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-12-Memory-and-Pooling-main-46e1e92e.svg" alt="메모리 및 오브젝트 풀링"></a><br>
 　몬스터, 경험치 잼, 피해량 표시의 생성과 반환, 풀 정리 과정을 설명합니다.</p>
 
-<p><a href="https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-19-Troubleshooting-main.png?v=4" width="177" height="28" alt="트러블슈팅 및 이슈 해결"></a><br>
+<p><a href="https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-19-Troubleshooting-main-cfa86a73.svg" alt="트러블슈팅 및 이슈 해결"></a><br>
 　첫 실행의 씬 전환과 몬스터 방향, 풀 정리 문제의 수정 이력입니다.</p>
 
 
