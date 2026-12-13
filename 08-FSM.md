@@ -4,7 +4,8 @@
 
 > 개발 및 아키텍처
 
-몬스터는 공격 거리와 사망 여부에 따라 상태를 전환합니다. 이동에서 공격으로 바뀌는 조건을 실제 AI 코드와 함께 확인할 수 있습니다.
+몬스터는 공격 거리와 사망 여부에 따라 상태를 바꿉니다.<br>
+이동에서 공격으로 전환하는 조건은 아래 상태도와 AI 코드에서 확인할 수 있습니다.
 
 <p><br></p>
 
@@ -30,12 +31,13 @@ stateDiagram-v2
 
 | 상태 | 확인되는 처리 |
 |---|---|
-| Idle | 이동 정지, 공격 정지 |
-| Move | 타깃 방향으로 Rigidbody2D 속도 적용 |
-| Attack | 이동 정지, MonsterAttack.TryAttack 호출 |
-| Dead | AI 중지, 사망 애니메이션 |
+| `Idle` | 이동 정지, 공격 정지 |
+| `Move` | 타깃 방향으로 Rigidbody2D 속도 적용 |
+| `Attack` | 이동 정지, MonsterAttack.TryAttack 호출 |
+| `Dead` | AI 중지, 사망 애니메이션 |
 
-전투가 종료되거나 타깃이 없으면 이동을 중지합니다. 상태 갱신은 타깃 거리와 `MonsterData.attackRange`를 사용합니다.
+전투가 종료되거나 타깃이 없으면 이동을 중지합니다.<br>
+상태 갱신은 타깃 거리와 `MonsterData.attackRange`를 사용합니다.
 
 <p><br></p>
 
@@ -55,11 +57,12 @@ stateDiagram-v2
 
 | 상태 | 표시와 동작 |
 |---|---|
-| Base | 기본 비석 표시, 체력 바 숨김 |
-| RuneActive | 룬 비석과 체력 바 표시, 피해 허용 |
-| Broken | 파괴 비석 표시, 성공 시 이벤트 스킬 시작 |
+| `Base` | 기본 비석 표시, 체력 바 숨김 |
+| `RuneActive` | 룬 비석과 체력 바 표시, 피해 허용 |
+| `Broken` | 파괴 비석 표시, 성공 시 이벤트 스킬 시작 |
 
-`Pillar.CanTakeDamage()`는 RuneActive 여부를 반환합니다. 두 번째 라운드 인덱스에서 활성화할 때 최대 HP에 2.7배 보정을 적용하는 코드가 있습니다.
+`Pillar.CanTakeDamage()`는 RuneActive 여부를 반환합니다.<br>
+두 번째 라운드 인덱스에서 활성화할 때 최대 HP에 2.7배 보정을 적용하는 코드가 있습니다.
 
 <p><br></p>
 

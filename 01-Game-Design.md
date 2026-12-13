@@ -5,6 +5,7 @@
 > 게임 기획
 
 한 판의 생존과 다음 판의 영구 성장을 연결한 모바일 액션 로그라이크입니다.
+
 **기획서 PDF** | [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/game-design.pdf) | [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/game-design.pdf)
 
 <p><br></p>

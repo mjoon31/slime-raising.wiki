@@ -4,7 +4,9 @@
 
 > 개발 및 아키텍처
 
-전투 진행과 생성, 보상 처리를 나눠 웨이브가 끝날 때 활성 몬스터와 다음 상태를 함께 확인합니다.
+웨이브가 끝나면 남아 있는 활성 몬스터와 다음 진행 상태를 함께 확인합니다.<br>
+이 과정에서 전투 진행, 몬스터 생성, 보상 처리를 각각 어떤 클래스가 맡는지 정리했습니다.
+
 **기술개발문서 PDF** | [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/technical-development.pdf) | [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/technical-development.pdf)
 
 <p><br></p>

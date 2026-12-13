@@ -4,7 +4,8 @@
 
 > 게임 기획
 
-웨이브와 비석 이벤트, 보스 전투가 한 라운드의 진행을 나눕니다.
+한 라운드는 웨이브와 비석 이벤트, 보스 전투로 구성됩니다.<br>
+씬이 바뀌는 순서와 몬스터가 등장하는 위치를 구분해 설명합니다.
 
 <p><br></p>
 
@@ -32,7 +33,9 @@
 
 <div><br></div>
 
-`RoundData` 안에 `WaveData` 목록을 두며, 각 웨이브가 일반 몬스터 목록과 보스 정보를 참조합니다. 데이터 폴더에는 Round Data 1, Round Data 2가 있습니다. Round Data 1에는 10개 웨이브가 기록되어 있고 마지막 웨이브에 보스가 설정되어 있습니다.
+`RoundData` 안에 `WaveData` 목록을 두며, 각 웨이브가 일반 몬스터 목록과 보스 정보를 참조합니다.<br>
+데이터 폴더에는 Round Data 1, Round Data 2가 있습니다.<br>
+Round Data 1에는 10개 웨이브가 기록되어 있고 마지막 웨이브에 보스가 설정되어 있습니다.
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
@@ -44,7 +47,8 @@ flowchart LR
     D --> E
 ~~~
 
-`SpawnManager`는 라운드 배열을 순회하며 마지막 라운드 이후 인덱스를 0으로 되돌립니다. 보스는 마지막 웨이브이면서 `spawnBoss`가 참일 때 생성됩니다.
+`SpawnManager`는 라운드 배열을 순회하며 마지막 라운드 이후 인덱스를 0으로 되돌립니다.<br>
+보스는 마지막 웨이브이면서 `spawnBoss`가 참일 때 생성됩니다.
 
 <p><br></p>
 

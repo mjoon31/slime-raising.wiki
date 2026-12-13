@@ -4,7 +4,8 @@
 
 > 트러블슈팅
 
-첫 실행 씬과 몬스터 방향 등 실제 이슈를 해당 수정 커밋과 연결했습니다.
+첫 전투 진입, 몬스터의 표시 방향, 전투 종료 시 풀 정리 문제를 수정 코드와 연결했습니다.<br>
+아래 이력 표에서 날짜별 커밋과 이슈를 확인할 수 있습니다.
 
 <p><br></p>
 
@@ -14,7 +15,10 @@
 
 <div><br></div>
 
-첫 설치 후 전투에 진입할 때 로딩 화면을 거치지 않았습니다. 로딩 코루틴에서 안내 문구 준비와 비동기 씬 활성화 순서를 수정했습니다. [변경 코드](https://github.com/mjoon31/slime-raising/commit/cb94828abd37adfc49d1c7e11b77d157d4ae0343)
+- **현상** — 첫 설치 후 전투에 들어갈 때 로딩 화면을 건너뛰었습니다.
+- **수정** — 로딩 코루틴에서 안내 문구를 준비하는 순서와 비동기로 불러온 씬을 활성화하는 순서를 조정했습니다.
+
+[변경 코드](https://github.com/mjoon31/slime-raising/commit/cb94828abd37adfc49d1c7e11b77d157d4ae0343)
 
 <p><br></p>
 
@@ -24,7 +28,10 @@
 
 <div><br></div>
 
-몬스터의 이동 방향과 화면에 보이는 방향이 어긋나 MonsterAnimator의 스케일 부호를 수정했습니다. [수정 내역](https://github.com/mjoon31/slime-raising/commit/8f75674664926a8bc33aed58921a5398cf2843c6)
+- **현상** — 몬스터의 이동 방향과 화면에 보이는 방향이 달랐습니다.
+- **수정** — `MonsterAnimator`에서 좌우 방향을 결정하는 스케일 부호를 바꿨습니다.
+
+[수정 내역](https://github.com/mjoon31/slime-raising/commit/8f75674664926a8bc33aed58921a5398cf2843c6)
 
 <p><br></p>
 
@@ -34,7 +41,10 @@
 
 <div><br></div>
 
-마지막 개체의 반환 콜백 안에서 풀을 비우면 반환 처리와 정리가 겹칩니다. 생성이 끝난 ID를 한 번만 예약하고 다음 프레임에 활성 수를 다시 확인해 풀을 비웁니다. [풀 정리 코드](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/SpawnManager.cs#L409-L459)
+- **원인** — 마지막 개체를 반환하는 콜백 안에서 풀을 비우면 반환과 정리가 겹칩니다.
+- **수정** — 생성이 끝난 ID를 한 번만 예약합니다. 다음 프레임에 활성 개체 수를 다시 확인한 뒤 풀을 비웁니다.
+
+[풀 정리 코드](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/SpawnManager.cs#L409-L459)
 
 <p><br></p>
 

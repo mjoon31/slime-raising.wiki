@@ -4,7 +4,8 @@
 
 > 아트 및 에셋
 
-폴더별 에셋 구성과 프로젝트 안에서 사용하는 위치를 설명합니다.
+씬과 코드, 프리팹은 각각 `01_Scenes`, `02_Scripts`, `03_Prefabs`에 보관합니다.<br>
+외부 에셋 폴더인 `00_ThirdParty`는 게임 저장소의 추적 대상에서 제외합니다.
 
 <p><br></p>
 
@@ -16,14 +17,14 @@
 
 | 경로 | 보관 대상 |
 |---|---|
-| Assets/00_ThirdParty | 외부 에셋 — 게임 저장소 추적 제외 |
-| Assets/01_Scenes | 씬 |
-| Assets/02_Scripts | 게임 코드 |
-| Assets/03_Prefabs | 프리팹 |
-| Assets/04_Images | 스프라이트, UI 이미지 |
-| Assets/05_Animation | Animator Controller, Animation Clip |
-| Assets/06_Data | ScriptableObject, Localization 데이터 |
-| Assets/07_Audio | 오디오, 믹서 |
+| `Assets/00_ThirdParty` | 외부 에셋 — 게임 저장소 추적 제외 |
+| `Assets/01_Scenes` | 씬 |
+| `Assets/02_Scripts` | 게임 코드 |
+| `Assets/03_Prefabs` | 프리팹 |
+| `Assets/04_Images` | 스프라이트, UI 이미지 |
+| `Assets/05_Animation` | Animator Controller, Animation Clip |
+| `Assets/06_Data` | ScriptableObject, Localization 데이터 |
+| `Assets/07_Audio` | 오디오, 믹서 |
 
 <p><br></p>
 
