@@ -1,4 +1,4 @@
-<a href="https://github.com/mjoon31/slime-raising/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-Home-top-096a9422.svg" alt="홈"></a> | <a href="https://github.com/mjoon31/slime-raising/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-Contents-top-810f1268.svg" alt="전체 목차"></a>
+<a href="https://github.com/mjoon31/slime-raising/wiki/Home"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-Home-top-096a9422.svg" alt="홈"></a> <sup>|</sup> <a href="https://github.com/mjoon31/slime-raising/wiki/Contents"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-Contents-top-810f1268.svg" alt="전체 목차"></a>
 
 <details open>
 <summary><strong>게임 기획</strong></summary>
