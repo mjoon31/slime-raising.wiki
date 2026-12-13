@@ -22,6 +22,8 @@ Unity 2022.3.60f1 | C# | Android | 개인 개발
 
 ## 처음 읽는 순서
 
+<div><br></div>
+
 <p><a href="https://github.com/mjoon31/slime-raising/wiki/02-Core-Loop"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-02-Core-Loop-main-a766793d.svg" alt="코어 루프 및 시스템 기획"></a><br>
 　전투 중 스킬 선택부터 전투 후 보상과 영구 강화까지 이어지는 흐름입니다.</p>
 
@@ -39,6 +41,8 @@ Unity 2022.3.60f1 | C# | Android | 개인 개발
 <a id="-프로젝트-소개"></a>
 
 ## 프로젝트 소개
+
+<div><br></div>
 
 **슬라임키우기**는 슬라임을 조작해 몬스터를 처치하고, 무작위 스킬 조합으로 성장하는 **2D 모바일 뱀서라이크 액션 로그라이크 RPG**입니다. 웨이브와 비석 이벤트, 보스 전투를 거치며 얻은 보상은 다음 전투를 위한 영구 능력 강화로 이어집니다.
 
@@ -59,6 +63,8 @@ Unity 2022.3.60f1 | C# | Android | 개인 개발
 <a id="-게임-미리보기"></a>
 
 ## 게임 미리보기
+
+<div><br></div>
 
 <table>
 <tr>
@@ -94,6 +100,8 @@ Unity 2022.3.60f1 | C# | Android | 개인 개발
 
 ## 게임 진행 흐름
 
+<div><br></div>
+
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
 flowchart TD
@@ -115,6 +123,8 @@ flowchart TD
 <a id="-구현에서-살펴볼-지점"></a>
 
 ## 구현에서 살펴볼 지점
+
+<div><br></div>
 
 - **데이터 분리** — ScriptableObject로 몬스터, 스킬, 라운드, 강화 정보를 관리합니다.
 - **상태 기반 동작** — 몬스터의 이동, 공격, 사망과 비석 이벤트 상태를 구분합니다.

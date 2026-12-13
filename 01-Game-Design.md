@@ -13,6 +13,8 @@
 
 ## 게임 개요
 
+<div><br></div>
+
 | 항목 | 내용 |
 |---|---|
 | 프로젝트 | 슬라임키우기, Slime Raising |
@@ -31,6 +33,8 @@
 
 ## 구현된 콘텐츠
 
+<div><br></div>
+
 | 콘텐츠 | 확인되는 구현 |
 |---|---|
 | 전투 | 플레이어 이동, 피격, 몬스터 AI, 자동 스킬 공격 |
@@ -44,6 +48,8 @@
 <p><br></p>
 
 ## 게임 화면
+
+<div><br></div>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_1.jpg" width="230" alt="로비"/>

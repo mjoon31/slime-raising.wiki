@@ -13,6 +13,8 @@
 
 ## 구성
 
+<div><br></div>
+
 아래 그림은 실제 클래스 참조와 책임을 요약한 구조도입니다.
 
 ~~~mermaid
@@ -43,6 +45,8 @@ flowchart TD
 
 ## 역할별 책임
 
+<div><br></div>
+
 | 영역 | 주요 클래스 | 책임 |
 |---|---|---|
 | 씬 | SceneLoadManager, SceneLoading | 씬 전환, 비동기 로딩, 팁 |
@@ -61,6 +65,8 @@ flowchart TD
 
 ## 씬을 넘어 유지되는 매니저
 
+<div><br></div>
+
 `UserManager`, `SceneLoadManager`, `SoundManager`는 `Instance`와 `DontDestroyOnLoad`를 사용합니다.  
 전투 씬의 `BattleManager`는 전투 상태를 제어하고 파괴 시 정적 참조를 해제합니다.
 
@@ -69,6 +75,8 @@ flowchart TD
 <p><br></p>
 
 ## 데이터 저장 흐름
+
+<div><br></div>
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%

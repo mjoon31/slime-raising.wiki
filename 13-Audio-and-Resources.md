@@ -12,6 +12,8 @@
 
 ## 재생 구조
 
+<div><br></div>
+
 `SoundManager`는 씬 전환 후에도 유지되며 BGM용, SFX용 AudioSource를 구분합니다. BGM은 씬 종류에 따라 교체하고, 효과음은 `PlayOneShot`을 사용합니다.
 
 | 분류 | 확인되는 예 |
@@ -30,6 +32,8 @@
 
 ## AudioMixer
 
+<div><br></div>
+
 | 노출 파라미터 | 담당 |
 |---|---|
 | MasterVolume | 전체 볼륨 |
@@ -43,6 +47,8 @@
 <p><br></p>
 
 ## 로컬라이제이션 리소스
+
+<div><br></div>
 
 `Assets/06_Data/Localization`에 언어 설정과 문자열 테이블이 있습니다. `LanguageManager`가 Locale을 전환하며, 스킬, 어빌리티 데이터의 이름, 설명 필드는 로컬라이제이션 키로 사용됩니다.
 

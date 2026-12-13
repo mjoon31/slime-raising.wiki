@@ -13,6 +13,8 @@
 
 ## 데이터 구조
 
+<div><br></div>
+
 | 데이터 | 주요 필드 | 용도 |
 |---|---|---|
 | ActiveSkillData | skillType, skillPrefab, maxLevel, count, damage, range, radius, speed, hitInterval, duration, cooldown | 액티브 스킬 |
@@ -32,6 +34,8 @@
 
 ## 스킬 레벨 데이터 예시
 
+<div><br></div>
+
 아래는 `ActiveSkillData_Electric Ball.asset`에 저장된 값입니다. 패시브, 어빌리티 등으로 보정되기 전 데이터입니다.
 
 | 항목 | Lv.1 | Lv.2 | Lv.3 | Lv.4 | Lv.5 |
@@ -50,6 +54,8 @@
 <p><br></p>
 
 ## 코드에서 확인되는 성장과 보상 수식
+
+<div><br></div>
 
 | 항목 | 처리 |
 |---|---|

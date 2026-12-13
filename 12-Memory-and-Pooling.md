@@ -12,6 +12,8 @@
 
 ## 몬스터 풀
 
+<div><br></div>
+
 `SpawnManager`는 몬스터 ID를 키로 `Dictionary<string, IObjectPool<Monster>>`를 관리합니다. `ObjectPool<Monster>` 생성 콜백에서 프리팹을 인스턴스화하고, 사용 시 Get, 반납 시 비활성화, 풀 정리 시 Destroy를 호출합니다.
 
 ~~~mermaid
@@ -36,6 +38,8 @@ flowchart TD
 <p><br></p>
 
 ## 경험치 잼 및 피해량 표시
+
+<div><br></div>
 
 `DropManager`는 경험치 잼을 종류별 Queue로 재사용하고 활성 잼 수를 제한합니다. `DamageTextManager`는 피해량 텍스트 풀을 관리합니다. 경험치 잼은 회수 시 비활성화하고 종류별 큐에 다시 넣습니다.
 

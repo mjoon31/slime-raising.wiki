@@ -12,6 +12,8 @@
 
 ## 씬 구성
 
+<div><br></div>
+
 | 순서 | 씬 | 역할 | 빌드 포함 |
 |---|---|---|---|
 | 0 | Title | 타이틀, 버전, 시작 입력 | 포함 |
@@ -27,6 +29,8 @@
 <p><br></p>
 
 ## 라운드와 웨이브
+
+<div><br></div>
 
 `RoundData` 안에 `WaveData` 목록을 두며, 각 웨이브가 일반 몬스터 목록과 보스 정보를 참조합니다. 데이터 폴더에는 Round Data 1, Round Data 2가 있습니다. Round Data 1에는 10개 웨이브가 기록되어 있고 마지막 웨이브에 보스가 설정되어 있습니다.
 
@@ -47,6 +51,8 @@ flowchart LR
 <p><br></p>
 
 ## 맵과 스폰 위치
+
+<div><br></div>
 
 - 스폰 범위는 `mapMinX / mapMaxX / mapMinY / mapMaxY`로 제한합니다.
 - 플레이어와의 최소 거리 판정에 `safeRadius`를 사용합니다.

@@ -4,6 +4,8 @@
 
 ## 게임 기획
 
+<div><br></div>
+
 <p><a href="https://github.com/mjoon31/slime-raising/wiki/01-Game-Design"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-01-Game-Design-main-f3bbf544.svg" alt="기획서"></a><br>
 　게임 개요와 전투, 성장 콘텐츠를 정리했습니다.</p>
 
@@ -22,6 +24,8 @@
 <p><br></p>
 
 ## 개발 및 아키텍처
+
+<div><br></div>
 
 <p><a href="https://github.com/mjoon31/slime-raising/wiki/06-System-Architecture"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-06-System-Architecture-main-d5760799.svg" alt="전체 시스템 아키텍처"></a><br>
 　씬 전환, 전투 진행, 몬스터 생성, 보상을 담당하는 클래스와 연결 구조입니다.</p>
@@ -42,6 +46,8 @@
 
 ## 아트 및 에셋
 
+<div><br></div>
+
 <p><a href="https://github.com/mjoon31/slime-raising/wiki/10-Assets"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-10-Assets-main-6734248b.svg" alt="에셋 폴더 구성"></a><br>
 　폴더별 에셋 구성과 프로젝트 안에서 사용하는 위치를 설명합니다.</p>
 
@@ -58,6 +64,8 @@
 
 ## 최적화
 
+<div><br></div>
+
 <p><a href="https://github.com/mjoon31/slime-raising/wiki/14-Profiling-and-Optimization"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-14-Profiling-and-Optimization-main-3b65a8ab.svg" alt="전투 자원 관리"></a><br>
 　활성 개체 수 제한과 전투 종료 시 자원 회수 과정을 설명합니다.</p>
 
@@ -67,6 +75,8 @@
 <p><br></p>
 
 ## 트러블슈팅
+
+<div><br></div>
 
 <p><a href="https://github.com/mjoon31/slime-raising/wiki/19-Troubleshooting"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/navigation/slime-19-Troubleshooting-main-cfa86a73.svg" alt="트러블슈팅 및 이슈 해결"></a><br>
 　첫 실행의 씬 전환과 몬스터 방향, 풀 정리 문제의 수정 이력입니다.</p>

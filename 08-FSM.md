@@ -12,6 +12,8 @@
 
 ## 몬스터 FSM
 
+<div><br></div>
+
 `MonsterAI`의 `MonsterState`는 Idle, Move, Attack, Dead로 구성됩니다.
 
 ~~~mermaid
@@ -40,6 +42,8 @@ stateDiagram-v2
 <p><br></p>
 
 ## 비석 FSM
+
+<div><br></div>
 
 ~~~mermaid
 stateDiagram-v2

@@ -12,6 +12,8 @@
 
 ## 코드 디렉터리
 
+<div><br></div>
+
 ~~~text
 Assets/02_Scripts/
 ├─ Camera/
@@ -32,6 +34,8 @@ Assets/02_Scripts/
 
 ## 구현에서 확인되는 구성 방식
 
+<div><br></div>
+
 | 방식 | 적용 위치 | 동작 |
 |---|---|---|
 | 싱글턴 형태의 접근 | UserManager, SoundManager,<br>SceneLoadManager, BattleManager | static Instance 제공 |
@@ -50,6 +54,8 @@ Assets/02_Scripts/
 
 ## 상태 변경과 자료구조
 
+<div><br></div>
+
 스탯 값은 캐릭터가 변경하고 체력 표시는 변경 이벤트를 구독합니다. 피해 처리 코드가 UI를 직접 찾지 않아도 표시를 갱신할 수 있습니다. [캐릭터 상태와 알림](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Character.cs#L121-L152)
 
 몬스터는 ID로 풀을 찾고, 경험치 잼은 종류별 큐에서 꺼내고 되돌립니다. 같은 재사용 목적이라도 종류별 조회와 인스턴스 대기에 필요한 자료구조가 다릅니다. [풀의 생성과 정리](12-Memory-and-Pooling)
@@ -59,6 +65,8 @@ Assets/02_Scripts/
 <p><br></p>
 
 ## 데이터와 코드의 연결
+
+<div><br></div>
 
 | 설정 항목 | 연결된 코드와 데이터 |
 |---|---|

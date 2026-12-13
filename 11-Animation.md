@@ -12,6 +12,8 @@
 
 ## 애니메이션 구성
 
+<div><br></div>
+
 플레이어와 몬스터별 Animator Controller 및 Animation Clip이 `Assets/05_Animation/Characters`에 있습니다.  
 스크립트 래퍼가 Animator 파라미터를 변경합니다.
 
@@ -32,6 +34,8 @@
 <p><br></p>
 
 ## 몬스터 방향 반전
+
+<div><br></div>
 
 `MonsterAnimator.SetFlip`은 `scaleFlip` Transform의 X 스케일 부호를 이동 방향에 맞게 변경합니다.  
 이동량이 작으면 방향 갱신을 생략합니다.
