@@ -5,7 +5,12 @@
 > 아트 및 에셋
 
 씬의 진행 시점에 맞춰 BGM을 재생하고 설정을 유지하는 구조입니다.
+
+<p><br></p>
+
 ## 재생 구조
+
+<p><br></p>
 
 `SoundManager`는 씬 전환 후에도 유지되며 BGM용, SFX용 AudioSource를 구분합니다. BGM은 씬 종류에 따라 교체하고, 효과음은 `PlayOneShot`을 사용합니다.
 
@@ -19,7 +24,11 @@
 
 `PlaySFX`는 마지막 재생 시각과 간격을 확인해 효과음 호출을 제한합니다. 여러 효과음이 공통 마지막 재생 시각을 사용합니다.
 
+<p><br></p>
+
 ## AudioMixer
+
+<p><br></p>
 
 | 노출 파라미터 | 담당 |
 |---|---|
@@ -29,13 +38,21 @@
 
 볼륨 입력은 0.0001~1로 제한한 뒤 `20 × log10(value)`로 데시벨 값에 반영합니다. 음소거는 -80dB를 사용합니다. 사용자 볼륨 값은 `UserManager`에서 PlayerPrefs로 저장합니다.
 
+<p><br></p>
+
 ## 로컬라이제이션 리소스
 
+<p><br></p>
+
 `Assets/06_Data/Localization`에 언어 설정과 문자열 테이블이 있습니다. `LanguageManager`가 Locale을 전환하며, 스킬, 어빌리티 데이터의 이름, 설명 필드는 로컬라이제이션 키로 사용됩니다.
+
+<p><br></p>
 
 ### 근거자료 클래스
 
 [SoundManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SoundManager.cs) | [SoundManager (AudioMixer)](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SoundManager_AudioMixer.cs) | [LanguageManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/LanguageManager.cs)
+
+<p><br></p>
 
 ### 관련 설정 및 자료
 

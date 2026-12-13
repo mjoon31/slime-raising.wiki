@@ -7,7 +7,11 @@
 전투 진행과 생성, 보상 처리를 나눠 웨이브가 끝날 때 활성 몬스터와 다음 상태를 함께 확인합니다.
 **📄 기술개발문서 PDF** | [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/technical-development.pdf) | [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/technical-development.pdf)
 
+<p><br></p>
+
 ## 구성
+
+<p><br></p>
 
 아래 그림은 실제 클래스 참조와 책임을 요약한 구조도입니다.
 
@@ -33,7 +37,11 @@ flowchart TD
     E --> ES["EventSpawnManager"]
 ~~~
 
+<p><br></p>
+
 ## 역할별 책임
+
+<p><br></p>
 
 | 영역 | 주요 클래스 | 책임 |
 |---|---|---|
@@ -47,12 +55,20 @@ flowchart TD
 | 표시 | BattleUI, PlayerUI, RewardUI 등 | 전투, 상태, 결과 표시 |
 | 공통 | SoundManager, LanguageManager | 오디오, 언어 |
 
+<p><br></p>
+
 ## 씬을 넘어 유지되는 매니저
+
+<p><br></p>
 
 `UserManager`, `SceneLoadManager`, `SoundManager`는 `Instance`와 `DontDestroyOnLoad`를 사용합니다.  
 전투 씬의 `BattleManager`는 전투 상태를 제어하고 파괴 시 정적 참조를 해제합니다.
 
+<p><br></p>
+
 ## 데이터 저장 흐름
+
+<p><br></p>
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
@@ -65,6 +81,8 @@ flowchart LR
 
 `UserManager`는 유저 이름, 레벨, 골드, 경험치와 표시 및 볼륨 옵션을 저장합니다.<br>
 어빌리티 구매 여부는 종류와 단계별 키로 기록합니다.
+
+<p><br></p>
 
 ### 근거자료 클래스
 

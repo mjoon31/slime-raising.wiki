@@ -5,7 +5,12 @@
 > 게임 기획
 
 웨이브와 비석 이벤트, 보스 전투가 한 라운드의 진행을 나눕니다.
+
+<p><br></p>
+
 ## 씬 구성
+
+<p><br></p>
 
 | 순서 | 씬 | 역할 | 빌드 포함 |
 |---|---|---|---|
@@ -17,7 +22,11 @@
 
 `SceneLoadManager`는 Build Settings에 등록된 씬 인덱스로 씬을 전환합니다.
 
+<p><br></p>
+
 ## 라운드와 웨이브
+
+<p><br></p>
 
 `RoundData` 안에 `WaveData` 목록을 두며, 각 웨이브가 일반 몬스터 목록과 보스 정보를 참조합니다. 데이터 폴더에는 Round Data 1, Round Data 2가 있습니다. Round Data 1에는 10개 웨이브가 기록되어 있고 마지막 웨이브에 보스가 설정되어 있습니다.
 
@@ -33,7 +42,11 @@ flowchart LR
 
 `SpawnManager`는 라운드 배열을 순회하며 마지막 라운드 이후 인덱스를 0으로 되돌립니다. 보스는 마지막 웨이브이면서 `spawnBoss`가 참일 때 생성됩니다.
 
+<p><br></p>
+
 ## 맵과 스폰 위치
+
+<p><br></p>
 
 - 스폰 범위는 `mapMinX / mapMaxX / mapMinY / mapMaxY`로 제한합니다.
 - 플레이어와의 최소 거리 판정에 `safeRadius`를 사용합니다.
@@ -42,9 +55,13 @@ flowchart LR
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/mjoon31/slime-raising/images/screenshot_5.jpg" width="280" alt="10번째 웨이브 보스 전투"/></p>
 
+<p><br></p>
+
 ### 근거자료 클래스
 
 [RoundData / WaveData](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Data/RoundData.cs) | [SpawnManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs) | [PillarManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/PillarManager.cs)
+
+<p><br></p>
 
 ### 관련 설정 및 자료
 

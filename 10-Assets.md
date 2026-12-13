@@ -5,7 +5,12 @@
 > 아트 및 에셋
 
 폴더별 에셋 구성과 프로젝트 안에서 사용하는 위치를 설명합니다.
+
+<p><br></p>
+
 ## 현재 에셋 분류
+
+<p><br></p>
 
 | 경로 | 보관 대상 |
 |---|---|
@@ -17,6 +22,8 @@
 | Assets/05_Animation | Animator Controller, Animation Clip |
 | Assets/06_Data | ScriptableObject, Localization 데이터 |
 | Assets/07_Audio | 오디오, 믹서 |
+
+<p><br></p>
 
 ### 관련 설정 및 자료
 
