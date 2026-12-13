@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 코드 디렉터리
-
 <p><br></p>
+
+## 코드 디렉터리
 
 ~~~text
 Assets/02_Scripts/
@@ -28,9 +28,9 @@ Assets/02_Scripts/
 
 <p><br></p>
 
-## 구현에서 확인되는 구성 방식
-
 <p><br></p>
+
+## 구현에서 확인되는 구성 방식
 
 | 방식 | 적용 위치 | 동작 |
 |---|---|---|
@@ -46,9 +46,9 @@ Assets/02_Scripts/
 
 <p><br></p>
 
-## 상태 변경과 자료구조
-
 <p><br></p>
+
+## 상태 변경과 자료구조
 
 스탯 값은 캐릭터가 변경하고 체력 표시는 변경 이벤트를 구독합니다. 피해 처리 코드가 UI를 직접 찾지 않아도 표시를 갱신할 수 있습니다. [캐릭터 상태와 알림](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Character.cs#L121-L152)
 
@@ -56,9 +56,9 @@ Assets/02_Scripts/
 
 <p><br></p>
 
-## 데이터와 코드의 연결
-
 <p><br></p>
+
+## 데이터와 코드의 연결
 
 | 설정 항목 | 연결된 코드와 데이터 |
 |---|---|
@@ -70,9 +70,13 @@ Assets/02_Scripts/
 
 <p><br></p>
 
+<p><br></p>
+
 ### 근거자료 클래스
 
 [Character](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Character.cs) | [SoundManager (AudioMixer)](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SoundManager_AudioMixer.cs) | [SpawnManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/SpawnManager.cs)
+
+<p><br></p>
 
 <p><br></p>
 

@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 플레이 흐름
-
 <p><br></p>
+
+## 플레이 흐름
 
 ~~~mermaid
 %%{init: {"flowchart": {"htmlLabels": false, "wrappingWidth": 340}}}%%
@@ -36,9 +36,9 @@ flowchart TD
 
 <p><br></p>
 
-## 전투 진행
-
 <p><br></p>
+
+## 전투 진행
 
 로비에서 전투를 시작하면 로딩 씬을 거쳐 첫 스킬을 선택합니다.  
 웨이브별로 등장하는 몬스터를 처치하면서 레벨을 올리고, 스킬을 추가하거나 강화합니다.
@@ -48,9 +48,9 @@ flowchart TD
 
 <p><br></p>
 
-## 전투 안의 성장
-
 <p><br></p>
+
+## 전투 안의 성장
 
 1. 전투 시작 시 스킬 선택 UI가 열립니다.
 2. 몬스터 처치 후 경험치 잼을 획득합니다.
@@ -65,9 +65,9 @@ flowchart TD
 
 <p><br></p>
 
-## 전투 밖의 성장
-
 <p><br></p>
+
+## 전투 밖의 성장
 
 | 단계 | 구현 |
 |---|---|
@@ -80,9 +80,9 @@ flowchart TD
 
 <p><br></p>
 
-## 이벤트
-
 <p><br></p>
+
+## 이벤트
 
 이벤트가 시작되면 WARNING 문구와 경고음이 나오고 비석 하나가 활성화됩니다.  
 제한시간 안에 비석을 파괴하면 번개 스킬이 발동합니다.  
@@ -101,9 +101,13 @@ flowchart TD
 
 <p><br></p>
 
+<p><br></p>
+
 ### 근거자료 클래스
 
 [SkillSelectUI](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/UI/SkillSlot/SkillSelectUI.cs) | [EventManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/EventManager.cs) | [RewardUI](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/UI/RewardUI.cs) | [Pillar](https://github.com/mjoon31/slime-raising/blob/96065b63ee846c686188bc33b9791392a41f4f78/Assets/02_Scripts/Map/Pillar.cs) | [EventSpawnManager](https://github.com/mjoon31/slime-raising/blob/96065b63ee846c686188bc33b9791392a41f4f78/Assets/02_Scripts/Manager/EventSpawnManager.cs) | [PlayerSkillManager](https://github.com/mjoon31/slime-raising/blob/96065b63ee846c686188bc33b9791392a41f4f78/Assets/02_Scripts/Manager/PlayerSkillManager.cs)
+
+<p><br></p>
 
 <p><br></p>
 

@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 몬스터 풀
-
 <p><br></p>
+
+## 몬스터 풀
 
 `SpawnManager`는 몬스터 ID를 키로 `Dictionary<string, IObjectPool<Monster>>`를 관리합니다. `ObjectPool<Monster>` 생성 콜백에서 프리팹을 인스턴스화하고, 사용 시 Get, 반납 시 비활성화, 풀 정리 시 Destroy를 호출합니다.
 
@@ -33,17 +33,21 @@ flowchart TD
 
 <p><br></p>
 
-## 경험치 잼 및 피해량 표시
-
 <p><br></p>
 
+## 경험치 잼 및 피해량 표시
+
 `DropManager`는 경험치 잼을 종류별 Queue로 재사용하고 활성 잼 수를 제한합니다. `DamageTextManager`는 피해량 텍스트 풀을 관리합니다. 경험치 잼은 회수 시 비활성화하고 종류별 큐에 다시 넣습니다.
+
+<p><br></p>
 
 <p><br></p>
 
 ### 사망 효과의 반환 경로
 
 몬스터가 죽으면 `SpawnDeathEffect`가 효과를 활성화합니다. 이 메서드는 `ReleaseDeadEffect(effect)`가 돌려주는 열거자를 실행하거나 순회하지 않습니다. 따라서 이 경로에서는 대기 뒤 비활성화와 큐 재등록이 실행되지 않습니다. [사망 시 호출](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Characters/Monster/Monster.cs#L247) | [생성과 반환 코드](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/DropManager.cs#L66-L95)
+
+<p><br></p>
 
 <p><br></p>
 

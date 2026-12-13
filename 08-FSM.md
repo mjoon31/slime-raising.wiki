@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 몬스터 FSM
-
 <p><br></p>
+
+## 몬스터 FSM
 
 `MonsterAI`의 `MonsterState`는 Idle, Move, Attack, Dead로 구성됩니다.
 
@@ -37,9 +37,9 @@ stateDiagram-v2
 
 <p><br></p>
 
-## 비석 FSM
-
 <p><br></p>
+
+## 비석 FSM
 
 ~~~mermaid
 stateDiagram-v2
@@ -56,6 +56,8 @@ stateDiagram-v2
 | Broken | 파괴 비석 표시, 성공 시 이벤트 스킬 시작 |
 
 `Pillar.CanTakeDamage()`는 RuneActive 여부를 반환합니다. 두 번째 라운드 인덱스에서 활성화할 때 최대 HP에 2.7배 보정을 적용하는 코드가 있습니다.
+
+<p><br></p>
 
 <p><br></p>
 

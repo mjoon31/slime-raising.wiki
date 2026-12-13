@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 현재 에셋 분류
-
 <p><br></p>
+
+## 현재 에셋 분류
 
 | 경로 | 보관 대상 |
 |---|---|
@@ -22,6 +22,8 @@
 | Assets/05_Animation | Animator Controller, Animation Clip |
 | Assets/06_Data | ScriptableObject, Localization 데이터 |
 | Assets/07_Audio | 오디오, 믹서 |
+
+<p><br></p>
 
 <p><br></p>
 

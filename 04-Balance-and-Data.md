@@ -5,13 +5,13 @@
 > 게임 기획
 
 스킬의 레벨별 수치와 몬스터, 라운드, 영구 강화 데이터를 정리했습니다.
-**📄 데이터테이블 PDF** | [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/data-tables.pdf) | [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/data-tables.pdf)
+**데이터테이블 PDF** | [미리보기](https://github.com/mjoon31/mjoon31/blob/main/docs/assets/resources/slime-raising/data-tables.pdf) | [다운로드](https://github.com/mjoon31/mjoon31/raw/refs/heads/main/docs/assets/resources/slime-raising/data-tables.pdf)
+
+<p><br></p>
 
 <p><br></p>
 
 ## 데이터 구조
-
-<p><br></p>
 
 | 데이터 | 주요 필드 | 용도 |
 |---|---|---|
@@ -28,9 +28,9 @@
 
 <p><br></p>
 
-## 스킬 레벨 데이터 예시
-
 <p><br></p>
+
+## 스킬 레벨 데이터 예시
 
 아래는 `ActiveSkillData_Electric Ball.asset`에 저장된 값입니다. 패시브, 어빌리티 등으로 보정되기 전 데이터입니다.
 
@@ -47,9 +47,9 @@
 
 <p><br></p>
 
-## 코드에서 확인되는 성장과 보상 수식
-
 <p><br></p>
+
+## 코드에서 확인되는 성장과 보상 수식
 
 | 항목 | 처리 |
 |---|---|
@@ -65,9 +65,13 @@
 
 <p><br></p>
 
+<p><br></p>
+
 ### 근거자료 클래스
 
 [Character](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Character.cs) | [Player](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/Player.cs) | [UserData](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Data/UserData.cs) | [BattleManager](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Manager/BattleManager.cs)
+
+<p><br></p>
 
 <p><br></p>
 

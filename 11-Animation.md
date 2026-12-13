@@ -8,9 +8,9 @@
 
 <p><br></p>
 
-## 애니메이션 구성
-
 <p><br></p>
+
+## 애니메이션 구성
 
 플레이어와 몬스터별 Animator Controller 및 Animation Clip이 `Assets/05_Animation/Characters`에 있습니다.  
 스크립트 래퍼가 Animator 파라미터를 변경합니다.
@@ -29,18 +29,22 @@
 
 <p><br></p>
 
-## 몬스터 방향 반전
-
 <p><br></p>
+
+## 몬스터 방향 반전
 
 `MonsterAnimator.SetFlip`은 `scaleFlip` Transform의 X 스케일 부호를 이동 방향에 맞게 변경합니다.  
 이동량이 작으면 방향 갱신을 생략합니다.
 
 <p><br></p>
 
+<p><br></p>
+
 ### 근거자료 클래스
 
 [PlayerAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Player/PlayerAnimator.cs) | [MonsterAnimator](https://github.com/mjoon31/slime-raising/blob/8f75674664926a8bc33aed58921a5398cf2843c6/Assets/02_Scripts/Characters/Monster/MonsterAnimator.cs)
+
+<p><br></p>
 
 <p><br></p>
 
